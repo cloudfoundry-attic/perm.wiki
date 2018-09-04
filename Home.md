@@ -1,1 +1,1 @@
-Welcome to the perm wiki!
+[A diary of all things Perm](https://sites.google.com/pivotal.io/perm/home)
