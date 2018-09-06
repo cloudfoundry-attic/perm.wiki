@@ -29,3 +29,7 @@ This is mostly used for storing Concourse pool state, e.g., for our active bosh-
 ### [perm-pws-ci](github.com/pivotal-cf/perm-pws-ci)
 
 This contains our pipelines for deploying Perm to PWS.
+
+### [perm-dotfiles](github.com/pivotal-cf/perm-dotfiles)
+
+This repo contains the files and instructions for a new perm workspace. 
