@@ -1,10 +1,15 @@
 # Perm API
 
-Perm's API revolves around the question of ***who* can perform *what*, *where***.
+Perm's API revolves around the question of **who** can perform *what*, ***where***.
 
-Perm answers this question a few ways, depending on what information is available, e.g., it can answer *whether* a given actor can perform some action on a resource; or, it can answer *for which* resources the actor can perform an action.
+Perm answers this question a few ways, depending on what information is available, e.g. it can answer ...
+
+1. Whether a given **actor** can perform some *action* on a ***resource***.
+1. For which ***resources*** the **actor** can perform an *action*.
 
 In addition, Perm provides **administrative functionality** to maintain administrative state.
+
+
 
 ## Terminology
 
